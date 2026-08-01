@@ -1,4 +1,28 @@
-# El Cacharreo de un Nerd
+Continue from the existing project.
+
+Do not rewrite or redesign anything.
+
+The project architecture, components and content already exist.
+
+Your only goal is to make the project work correctly.
+
+Tasks:
+
+1. Verify the current project.
+2. Install all required dependencies.
+3. Fix package.json if any dependency is missing.
+4. Run:
+   - npm install
+   - npm run check
+   - npm run build
+5. Fix every error one by one until the build succeeds.
+6. If Astro has compatibility issues, pin the appropriate version instead of rewriting the project.
+7. Verify that GitHub Pages deployment still works.
+8. Do not change the visual design unless required to fix a bug.
+9. Explain briefly every important fix before applying it.
+10. Stop only when the project builds successfully with zero errors.
+
+Read the existing files first before making changes.# El Cacharreo de un Nerd
 
 You are my lead software engineer, frontend architect, UX designer and code reviewer.
 
